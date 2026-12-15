@@ -1,4 +1,4 @@
-FROM mongo:8.0.32@sha256:4968f22d0c6c10ef29952f3e807f62872ba22b3312f25803564fbfc08255efc2
+FROM mongo:9.0.9@sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5
 # Use mongod + mongosh only. Backups copy a cleanly stopped data volume.
 # Root switching, the old YAML config helper, and separate import/export tools
 # are not needed by this deployment. Configure mongod using the provided args.
